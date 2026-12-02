@@ -2,8 +2,8 @@ name: Katabump Auto Renew
 
 on:
   schedule:
-    # 每天 UTC 0 点（北京时间 8 点）
-    - cron: "0 0 * * *"
+    # 每天 11:00 Asia/Shanghai（UTC 03:00）。GitHub 定时任务可能推迟，无法保证整点准时。
+    - cron: "0 3 * * *"
   workflow_dispatch:
 
 permissions:
