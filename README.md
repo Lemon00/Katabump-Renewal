@@ -84,7 +84,7 @@
 
 ### 步骤 4：定时运行
 
-- 当前默认定时：每天 UTC `00:00`（北京时间 `08:00`）。
+- 当前默认定时：每天 11:00 Asia/Shanghai（UTC `03:00`）。GitHub 的 schedule 可能推迟数分钟到数小时，不能保证整点准时开始。
 - 如需调整，编辑文件：
   `/home/runner/work/Katabump-Renewal/Katabump-Renewal/.github/workflows/renew.yml`
   中的 `cron` 表达式。
